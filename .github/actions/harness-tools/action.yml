@@ -16,7 +16,7 @@ runs:
     - id: distribution
       uses: chrono-harness/chrono-harness-distribution@c59127e42d69c82e73b52ae77ba2e4aaf62b2260
     - id: host-release
-      uses: chrono-harness/chrono-harness-host-release@ba88102ccb654047c538a4514643e162ef95bcb1
+      uses: chrono-harness/chrono-harness-host-release@c2ec4a523aaeb6d529648e54ea0a0b7f68b6d9f2
     - id: instructions
       uses: chrono-harness/chrono-harness-instructions@5be1e4d3869bc6541885f4fbb55cbb069c73a58d
     - id: judge-ci
