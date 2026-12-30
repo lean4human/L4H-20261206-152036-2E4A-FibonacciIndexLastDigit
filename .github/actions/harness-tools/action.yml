@@ -18,23 +18,23 @@ runs:
     - id: host-release
       uses: chrono-harness/chrono-harness-host-release@f61f5bff27df27b286be76349b16f0b8ecf7cfa1
     - id: instructions
-      uses: chrono-harness/chrono-harness-instructions@f8dd5d96403d409b8cfacab406d62c49ea87c7bf
+      uses: chrono-harness/chrono-harness-instructions@850e4eb11a5e0054143d3196792ad0473cacda8b
     - id: judge-ci
-      uses: chrono-harness/chrono-harness-judge-ci@d654e2f626b96e39ae6be691518f458da684cd33
+      uses: chrono-harness/chrono-harness-judge-ci@e22e56b58b3e94c16934029b78672229186053d1
     - id: judge-cost
-      uses: chrono-harness/chrono-harness-judge-cost@f54a2a046e87f718f3a3f6ee46c9e41b082c99cb
+      uses: chrono-harness/chrono-harness-judge-cost@57af703faa3fde43dfbda3b94f6d9c5e896afd2b
     - id: judge-filemap
-      uses: chrono-harness/chrono-harness-judge-filemap@28de71cd1040357cf050c94d644c47340b69f099
+      uses: chrono-harness/chrono-harness-judge-filemap@7a0a1785e0d02a1113c569aa995fa3c1f1ee9f20
     - id: judge-mixed
-      uses: chrono-harness/chrono-harness-judge-mixed@fa10994a5a2597eb4e0a2958561b54515c28f845
+      uses: chrono-harness/chrono-harness-judge-mixed@e2767cc69fa01dbee4c6240fddabf4f859fe56cc
     - id: judge-projects
-      uses: chrono-harness/chrono-harness-judge-projects@ca20d58997512c8f4f4b94e8bc16b3c84ff55202
+      uses: chrono-harness/chrono-harness-judge-projects@41a7c34425bfc954763d30432a22147f604d0766
     - id: judge-registration
-      uses: chrono-harness/chrono-harness-judge-registration@d895e2f0b1b8366ba1ab766d4d13aedb2aaa27a8
+      uses: chrono-harness/chrono-harness-judge-registration@8e71d200395c1bc0c2aaf3b424731dff064fb9a1
     - id: judge-routes
-      uses: chrono-harness/chrono-harness-judge-routes@260ae082567aaf62663c9c99af549d0867df451d
+      uses: chrono-harness/chrono-harness-judge-routes@f57ca4530ce13b774ee18e73cdcba69d40c9e43d
     - id: judge-workflow
-      uses: chrono-harness/chrono-harness-judge-workflow@747d8c1cb9d323466dc2ac54d6007d2e84290c5e
+      uses: chrono-harness/chrono-harness-judge-workflow@941acba20fbab09e5c3dd7098ba140a03dc471eb
     - id: runner
       uses: chrono-harness/chrono-harness-runner@9aec8050873e65d84eb35dc3cf9db270e2aed4de
     - id: test-git
